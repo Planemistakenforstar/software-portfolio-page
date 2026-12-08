@@ -40,12 +40,11 @@
 				<div class="flex flex-1 flex-col space-y-1.5">
 					<BlurFade
 						delay={BLUR_FADE_DELAY}
-						class="text-3xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none"
-						yOffset={8}>Hi, I'm Bhide 👋</BlurFade
+						class="text-3xl font-bold  sm:text-5xl xl:text-6xl/none"
+						yOffset={8}>Hi, I'm Orestis 👋</BlurFade
 					>
 					<BlurFade class="max-w-[600px] md:text-xl" delay={BLUR_FADE_DELAY}
-						>Software Engineer turned Entrepreneur. I love building things and helping people. Very
-						active on Twitter.</BlurFade
+						>Full-Stack Software Engineer. I love building things and helping people. </BlurFade
 					>
 				</div>
 				<BlurFade delay={BLUR_FADE_DELAY}>
@@ -92,8 +91,7 @@
 						href={edu.href}
 						logoUrl={edu.logoUrl}
 						company={edu.school}
-						title={edu.school}
-						subtitle={edu.degree}
+						title={edu.degree}
 						start={edu.start}
 						end={edu.end}
 					/>
@@ -123,12 +121,11 @@
 						<div class="inline-block rounded-lg bg-foreground px-3 py-1 text-sm text-background">
 							My Projects
 						</div>
-						<h2 class="text-3xl font-bold tracking-tighter sm:text-5xl">
+						<h2 class="text-3xl font-bold sm:text-5xl">
 							Check out my latest work
 						</h2>
 						<p
-							class="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed"
-						>
+							class="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
 							I&apos;ve worked on a variety of projects, from simple websites to complex web
 							applications. Here are a few of my favorites.
 						</p>
@@ -158,31 +155,22 @@
 			<BlurFade delay={BLUR_FADE_DELAY}>
 				<div class="flex flex-col items-center justify-center space-y-4 text-center">
 					<div class="space-y-2">
-						<div class="inline-block rounded-lg bg-foreground px-3 py-1 text-sm text-background">
-							Hackathons
-						</div>
-						<h2 class="text-3xl font-bold tracking-tighter sm:text-5xl">I like building things</h2>
+						<h2 class="text-3xl font-bold sm:text-5xl">I like building things</h2>
 						<p
 							class="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed"
 						>
-							During my time in university, I attended{' '}
-							{DATA.hackathons.length}+ hackathons. People from around the country would come
-							together and build incredible things in 2-3 days. It was eye-opening to see the
-							endless possibilities brought to life by a group of motivated and passionate
-							individuals.
+							Moreover, because of the reason I come from a total different background than programming,
+							I have a more clear and nitid eye for graphic design and user experience.
+							I have worked with agencies, startups and companies to create beautiful and functional websites and applications.
+							Moreover, I never stop learning or reject the new technologies that are coming out.
+							Therefore, this website is built with SvelteKit, TailwindCSS, TypeScript and Vite.
+							I also use Github Actions for CI/CD and OVHcloud for hosting. I also use a bit of Lovable for working on my projects 
+							and a bit of Figma for designing my projects.
 						</p>
 					</div>
 				</div>
 			</BlurFade>
-			<BlurFade delay={BLUR_FADE_DELAY * 2}>
-				<ul class="mb-4 ml-4 divide-y divide-dashed border-l">
-					{#each DATA.hackathons as project}
-						<BlurFade delay={BLUR_FADE_DELAY}>
-							<HackathonCard {...project} />
-						</BlurFade>
-					{/each}
-				</ul>
-			</BlurFade>
+		
 		</div>
 	</section>
 	<section id="contact">
@@ -192,14 +180,11 @@
 					<div class="inline-block rounded-lg bg-foreground px-3 py-1 text-sm text-background">
 						Contact
 					</div>
-					<h2 class="text-3xl font-bold tracking-tight sm:text-5xl">Get in Touch</h2>
+					<h2 class="text-3xl font-bold sm:text-5xl">Get in Touch</h2>
 					<p
 						class="mx-auto max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed"
 					>
 						Want to chat? Just shoot me a dm
-						<a href={DATA.contact.social.X.url} class="text-blue-500 hover:underline">
-							with a direct question on twitter
-						</a>
 						and I&apos;ll respond whenever I can. I will ignore all soliciting.
 					</p>
 				</div>

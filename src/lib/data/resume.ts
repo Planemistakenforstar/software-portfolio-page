@@ -3,67 +3,90 @@ import { CodeIcon, Github, Globe, HomeIcon, NotebookIcon, Youtube } from 'lucide
 import GithubSvg from '$lib/imgs/github.svg';
 import GithubDarkSvg from '$lib/imgs/github-dark.svg';
 
-import PeerListSvg from '$lib/imgs/peerlist.svg';
-import PeerListDarkSvg from '$lib/imgs/peerlist-dark.svg';
-
 import GmailSvg from '$lib/imgs/gmail.svg';
 import GmailDarkSvg from '$lib/imgs/gmail-dark.svg';
 
 import LinkedinSvg from '$lib/imgs/linkedin.svg';
 import LinkedinDarkSvg from '$lib/imgs/linkedin-dark.svg';
 
-import TwitterSvg from '$lib/imgs/x.svg';
-import TwitterDarkSvg from '$lib/imgs/x-dark.svg';
 
-import AtomicImg from '$lib/imgs/atomic.png';
-import ShopifyImg from '$lib/imgs/shopify.svg';
-import NvidiaImg from '$lib/imgs/nvidia.png';
-import SplunkImg from '$lib/imgs/splunk.svg';
-import LimeImg from '$lib/imgs/lime.svg';
-import MitreMediaImg from '$lib/imgs/mitremedia.png';
-import BuildSpaceImg from '$lib/imgs/buildspace.jpg';
-import WaterLooImg from '$lib/imgs/waterloo.png';
-import LaurierImg from '$lib/imgs/laurier.png';
-import IBImg from '$lib/imgs/ib.png';
-
+import TopDoctorsImg from '$lib/imgs/top_doctors_europe_logo.jpg';
+import RecoletasImg from '$lib/imgs/logo-vector-recoletas-red-hospitalaria.jpg';
+import CultOfTheBladeImg from '$lib/imgs/cult-of-the-blade.png';
+import FilmmakerPortfolioImg from '$lib/imgs/eirini-chatzi-website.png';
+import MusicForumImg from '$lib/imgs/music-community-platform.jpg';
+import EroticMuseumImg from '$lib/imgs/erotic-museum.png';
+import ResnovaeImg from '$lib/imgs/resnovae-logo.png';
+import OdiseaBcnImg from '$lib/imgs/odisea_barcelona_sl_logo.jpg';
+import SalesiansImg from '$lib/imgs/logo-salesians-sarria.png';
+import UdemyImg from '$lib/imgs/udemy-logo.png'
+import DeustoFormacionImg from '$lib/imgs/deusto-formacion-logo.png'
+import avatarImg from '$lib/imgs/avatar.jpg';
 // Your resume data
 export let DATA = {
-	name: 'Sikandar Bhide',
+	name: 'Orestis Synefakoulis',
 	initials: 'SB',
 	url: 'https://github.com/SikandarJODD',
 	img: 'https://i.pinimg.com/736x/9e/dc/a6/9edca66eba199828bda2dbaf35642154.jpg',
-	location: 'Mumbai, India',
+	location: 'Athens, Greece',
 	locationLink: 'https://www.google.com/maps/place/mumbai',
 	description:
 		'Software Engineer turned Entrepreneur. I love building things and helping people. Very active on Twitter.',
-	summary:
-		'At the end of 2022, I quit my job as a software engineer to go fulltime into building and scaling my own SaaS businesses. In the past, [I pursued a double degree in computer science and business](/#education), [interned at big tech companies in Sil// icon Valley](https://www.youtube.com/watch?v=d-LJ2e5qKdE), and [competed in over 21 hackathons for fun](/#hackathons). I also had the pleasure of being a part of the first ever in-person cohort of buildspace called [buildspace sf1](https://buildspace.so/sf1).',
-	avatarUrl: 'https://i.pinimg.com/564x/df/d2/76/dfd276448eed0f2b6094d1cb2c9d0269.jpg',
+	summary: `My name is Orestis and I am from Greece. I was born in 1994 and from the summer of 2020 I have been relocated in Greece, after living 8 years in Barcelona, Spain.
+
+As regarding the languages, I speak Spanish, English and Greek. Greek is my mother tongue and I have to say that for the part of not being born as a Spanish-speaking person, I deem that I surely speak better Spanish than English after spending almost a decade in Spain.
+
+During my first year abroad in which I learned spanish, I registered for a Higher Technician Diploma in Graphic Design and Editorial Production (Salesians de Sarria). Thence was the beginning of my first contact with the world of programming. I had a subject which was more centered to Web Design and basic coding principles, and more or less that's how I got into HTML5, CSS3, and a bit of JavaScript.
+
+As a person, I am proactive, passionate, hard-working, patient and resolute. Therefore, I always manage to be efficient with my time management, well organized and meticulous in order to attain a methodic and productive state day to day. I always try to separate my professional life from my personal since I believe that one must set boundaries to establish a balance between satisfying personal and professional needs. My aspiration as a programmer was never to be the best, but at the very least, to be able to collaborate and contribute new ideas and innovation.
+
+I believe in teamwork, but I am also highly autonomous and capable of taking on major responsibilities, as I have been working as a programmer for approximately 9 years. That being said, I prefer to approach my career with a willingness to take on new challenges, expanding my knowledge, accelerating my learning, and sharpening my perception both as a professional and, above all, as a human being.
+
+Moving into the more technical details of why I am writing this letter, I enjoy programming and designing architectures tailored for web and software applications. I focus on projects that improve user experience, interfaces, and infrastructure, aiming to build an ecosystem that does more than just work in production.
+
+Furthermore, from my point of view, this ecosystem must be maintainable, durable, and viable for the long-term success of a business. Finally, to conclude this section, it is not that I don't believe in AI—far from it. I do use it on a daily basis, but with great caution and care. I always try to understand exactly why, where, and how I should apply it.
+
+From what I have experienced as a programmer, there was an era when people asked questions, consulted forums, read, and thoroughly documented and questioned many technical programming concepts. Now, we are drowning in an ocean of information, and I sometimes believe it is better to focus on the real knowledge a person possesses rather than on what Claude or any other LLM generates. I am trying to truly reflect my opinion on this matter because, as time goes by, we must stay alert; otherwise, in a few years, we will lack the genuine knowledge of how ICT ecosystems actually work.
+
+At this time, I have decided to submit my CV because I believe my profile aligns with the technical requirements for this job opening as a Front-end or Full Stack Developer. I have tried to be as detailed and clear as possible regarding my aspirations and how I can adapt to either a small or large team.
+
+Sincerely, Orestis`,	
+    avatarUrl: avatarImg,
 	skills: [
-		'Svelte',
-		'Sveltekit',
+		'C#',
+		'.NET Framework',
+		'.NET Core',
+		'Entity Framework Core',
+		'Javascript',
+		'CSS',
+		'TailwindCSS',
 		'Typescript',
 		'Node.js',
 		'Python',
-		'Go',
-		'Postgres',
+		'MySQL',
 		'Docker',
-		'Kubernetes',
-		'Java',
-		'C++'
+		'React.js',
+		'PHP 7-8',
+		'Wordpress',
+		'Windows Powershell',
+		'Linux Terminal',
+		'Git CLI',
+		'Gitlab',
+		'Github',
+		'Azure DevOps',
+		'IIS Express'
 	],
 	navbar: [
-		{ href: '/', icon: HomeIcon, label: 'Home' },
-		{ href: '/blog', icon: NotebookIcon, label: 'Blog' },
+		{ href: '#', icon: HomeIcon, label: 'Home' },
 		{ href: '#', icon: CodeIcon, label: 'Projects' }
 	],
 	contact: {
-		email: 'hello@example.com',
-		tel: '+123456789',
+		email: 'orissin26@gmail.com',
+		tel: '+306945027169',
 		social: {
 			GitHub: {
 				name: 'GitHub',
-				url: 'https://github.com/SikandarJODD/portfolio-template',
+				url: 'https://github.com/Planemistakenforstar',
 				// // icon: Icons.github,
 				icon: GithubSvg,
 				navbar: true,
@@ -71,38 +94,15 @@ export let DATA = {
 			},
 			LinkedIn: {
 				name: 'LinkedIn',
-				url: 'https://www.linkedin.com/in/sikandar-bhide/',
+				url: 'https://www.linkedin.com/in/orestis-synefakoulis-6abab181/',
 				// // icon: Icons.linkedin,
 				icon: LinkedinSvg,
 				navbar: true,
 				dark_icon: LinkedinDarkSvg
 			},
-			X: {
-				name: 'X',
-				url: 'https://twitter.com/Sikandar_Bhide',
-				// // icon: Icons.x,
-				icon: TwitterSvg,
-				navbar: true,
-				dark_icon: TwitterDarkSvg
-			},
-			PeerList: {
-				name: 'PeerList',
-				url: 'https://peerlist.io/bhide',
-				// // icon: Icons.x,
-				icon: PeerListSvg,
-				navbar: true,
-				dark_icon: PeerListDarkSvg
-			},
-			// Youtube: {
-			// 	name: 'Youtube',
-			// 	url: 'https://github.com/SikandarJODD',
-			// 	// // icon: Icons.youtube,
-			// 	icon: Youtube,
-			// 	navbar: true
-			// },
 			email: {
 				name: 'Send Email',
-				url: '#',
+				url: 'mailto:orissin26@gmail.com',
 				// // icon: Icons.email,
 				icon: GmailSvg,
 				navbar: false,
@@ -112,629 +112,212 @@ export let DATA = {
 	},
 	work: [
 		{
-			company: 'Atomic Finance',
-			href: 'https://atomic.finance',
+			company: 'Resnovae Consultants',
+			href: '#',
 			badges: [],
-			location: 'Remote',
-			title: 'Bitcoin Protocol Engineer',
-			logoUrl: AtomicImg,
-			start: 'May 2021',
-			end: 'Oct 2022',
+			location: 'Athens, Greece',
+			title: 'Fullstack / Software Developer',
+			logoUrl: ResnovaeImg,
+			start: 'March 2026',
+			end: 'October 2026',
 			description:
-				'Implemented the Bitcoin discreet log contract (DLC) protocol specifications as an open source Typescript SDK. Dockerized all microservices and setup production kubernetes cluster. Architected a data lake using AWS S3 and Athena for historical backtesting of bitcoin trading strategies. Built a mobile app using react native and typescript.'
+				`Web and software development across frontend and backend with .NET 9-10/C#, SQL querying and data migration, SSMS 2022, Python for custom LLMs, Azure Vision, GitHub Copilot (Claude, GPT-5, etc.) and agentic workflows.
+
+Working with Razor, React 18/19, Vite, TypeScript, APIs and version control (GitHub and Azure).
+
+Managing and deploying multiple corporate products on IIS, Windows PowerShell and desktop terminal applications for bulk data synchronization and updates.
+
+Implementing Power BI queries for company data reports.`
 		},
 		{
-			company: 'Shopify',
+			company: 'Grupo Hospitalario Recoletas',
+			href: 'https://www.gruporecoletas.com/',
 			badges: [],
-			href: 'https://shopify.com',
-			location: 'Remote',
-			title: 'Software Engineer',
-			logoUrl: ShopifyImg,
-			start: 'January 2021',
-			end: 'April 2021',
+			location: 'Valladolid, Spain',
+			title: 'Fullstack Developer',
+			logoUrl: RecoletasImg,
+			start: 'October 2020',
+			end: 'November 2025',
 			description:
-				'Implemented a custom Kubernetes controller in Go to automate the deployment of MySQL and ProxySQL custom resources in order to enable 2,000+ internal developers to instantly deploy their app databases to production. Wrote several scripts in Go to automate MySQL database failovers while maintaining master-slave replication topologies and keeping Zookeeper nodes consistent with changes.'
+				`Web development with .NET 5.0-.NET 8.0/C#, HTML5, CSS3, Bootstrap 3/4/5, jQuery, integrations with Razor/Blazor, React, Vanilla JavaScript and Vue.js for the company web products and software, including telemedicine services.
+
+Used Agile methodologies with Jira and version control using GitLab and SourceTree.
+
+Unit testing with React Testing Library and Jest. Utilized Node.js, npm and Vite.`
 		},
 		{
-			company: 'Nvidia',
-			href: 'https://nvidia.com/',
+			company: 'Top Doctors',
+			href: 'https://www.topdoctorsgroup.com/',
 			badges: [],
-			location: 'Santa Clara, CA',
-			title: 'Software Engineer',
-			logoUrl: NvidiaImg,
-			start: 'January 2020',
-			end: 'April 2020',
+			location: 'Barcelona, Spain',
+			title: 'Front-end / Full-stack Developer',
+			logoUrl: TopDoctorsImg,
+			start: 'April 2018',
+			end: 'July 2020',
 			description:
-				'Architected and wrote the entire MVP of the GeForce Now Cloud Gaming internal admin and A/B testing dashboard using React, Redux, TypeScript, and Python.'
+				`Web development and programming with PHP, CakePHP, JavaScript, jQuery, HTML5, CSS3, SASS and Vue.js for an online private healthcare services company.
+
+Used Agile methodologies with Jira and version control using Subversion (SVN).
+
+Utilized the Linux terminal and Docker for CI/CD (Continuous Integration/Continuous Deployment).`
 		},
 		{
-			company: 'Splunk',
-			href: 'https://splunk.com',
+			company: 'M.E.B Erotic Museum Barcelona',
+			href: '#',
 			badges: [],
-			location: 'San Jose, CA',
-			title: 'Software Engineer',
-			logoUrl: SplunkImg,
-			start: 'January 2019',
-			end: 'April 2019',
+			location: 'Barcelona, Spain',
+			title: 'Web Developer',
+			logoUrl: EroticMuseumImg,
+			start: 'June 2017',
+			end: 'March 2018',
 			description:
-				'Co-developed a prototype iOS app with another intern in Swift for the new Splunk Phantom security orchestration product (later publicly demoed and launched at .conf annual conference in Las Vegas). Implemented a realtime service for the iOS app in Django (Python) and C++; serialized data using protobufs transmitted over gRPC resulting in an approximate 500% increase in data throughput.'
+				`Web development and programming with PHP, WordPress, PrestaShop, HTML5, CSS3 and jQuery.
+
+Managed hosting and DNS for the Erotic Museum of Barcelona.`
 		},
 		{
-			company: 'Lime',
-			href: 'https://li.me/',
+			company: 'Odisea S.L.',
+			href: '',
 			badges: [],
-			location: 'San Francisco, CA',
-			title: 'Software Engineer',
-			logoUrl: LimeImg,
-			start: 'January 2018',
-			end: 'April 2018',
+			location: 'Barcelona, Spain',
+			title: 'Web Designer / Developer',
+			logoUrl: OdiseaBcnImg,
+			start: 'January 2017',
+			end: 'May 2017',
 			description:
-				'Proposed and implemented an internal ruby API for sending/receiving commands to scooters over LTE networks. Developed a fully automated bike firmware update system to handle asynchronous firmware updates of over 100,000+ scooters worldwide, and provide progress reports in real-time using React, Ruby on Rails, PostgreSQL and AWS EC2 saving hundreds of developer hours.'
+				`Built responsive landing pages, static websites and email newsletters for clients such as CaixaBank and Port Forum.
+
+Stack: HTML5, CSS3, Vanilla JavaScript, jQuery and PHP.
+
+Ensured cross-browser compatibility and pixel-perfect rendering across all devices and email clients.`
 		},
 		{
-			company: 'Mitre Media',
-			href: 'https://mitremedia.com/',
+			company: 'tu tiendadevideojuegos.com',
+			href: '#',
 			badges: [],
-			location: 'Toronto, ON',
-			title: 'Software Engineer',
-			logoUrl: MitreMediaImg,
-			start: 'May 2017',
-			end: 'August 2017',
+			location: 'Barcelona, Spain',
+			title: 'Web Designer / Developer Internship',
+			logoUrl: null,
+			start: 'October 2015',
+			end: 'March 2016',
 			description:
-				'Designed and implemented a robust password encryption and browser cookie storage system in Ruby on Rails. Leveraged the Yahoo finance API to develop the dividend.com equity screener'
-		}
+				`Web design and development for an online video games sales platform.
+
+Prestashop management, HTML, CSS and JavaScript.
+
+Used Smarty template engine (PHP). Designed and developed banners and newsletters.`
+		},
+		{
+			company: 'Scorpio Digital S.L.A. / Rebeldes Marketing Online',
+			href: '#',
+			badges: [],
+			location: 'Barcelona, Spain',
+			title: 'Web Design Freelance',
+			logoUrl: null,
+			start: 'April 2015',
+			end: 'February 2016',
+			description:
+				`Web design and development for a digital marketing agency.
+
+Built and optimized responsive websites and digital assets to align with diverse client marketing strategies.`
+		},
 	],
 	education: [
 		{
-			school: 'Buildspace',
-			href: 'https://buildspace.so',
-			degree: 's3, s4, sf1, s5',
-			logoUrl: BuildSpaceImg,
-			start: '2023',
-			end: '2024'
-		},
-		{
-			school: 'University of Waterloo',
-			href: 'https://uwaterloo.ca',
-			degree: "Bachelor's Degree of Computer Science (BCS)",
-			logoUrl: WaterLooImg,
-			start: '2016',
-			end: '2021'
-		},
-		{
-			school: 'Wilfrid Laurier University',
-			href: 'https://wlu.ca',
-			degree: "Bachelor's Degree of Business Administration (BBA)",
-			logoUrl: LaurierImg,
-			start: '2016',
-			end: '2021'
-		},
-		{
-			school: 'International Baccalaureate',
-			href: 'https://ibo.org',
-			degree: 'IB Diploma',
-			logoUrl: IBImg,
-			start: '2012',
+			school: 'Salesians de Sarria',
+			href: 'https://www.salesianssarria.com/ca/',
+			degree: 'Grado Superior en Diseño Gráfico y Producción Editorial',
+			logoUrl: SalesiansImg,
+			start: '2013',
 			end: '2016'
+		},
+		{
+			school: 'Deusto Formación',
+			href: 'https://www.deustoformacion.com/',
+			degree: 'Grado Superior en Programación con HTML5, CSS3, JavaScript y PHP/MySQL',
+			logoUrl: DeustoFormacionImg,
+			start: '2017',
+			end: '2020'
+		},
+		{
+			school: 'Udemy',
+			href: 'https://www.udemy.com/course/react-cero-experto/',
+			degree: 'React.js Bootcamp - Fernando Herrera, de 0 a Experto',
+			logoUrl: UdemyImg,
+			start: 'January 2026',
+			end: 'March 2026'
 		}
 	],
 	projects: [
 		{
-			title: 'Chat Collect',
-			href: 'https://chatcollect.com',
-			dates: 'Jan 2024 - Feb 2024',
+			title: 'Cult of the Blade Barbershop',
+			href: 'https://cultoftheblade.com/',
+			dates: 'July 2025 - September 2025',
 			active: true,
 			description:
-				'With the release of the [OpenAI GPT Store](https://openai.com/blog/introducing-the-gpt-store), I decided to build a SaaS which allows users to collect email addresses from their GPT users. This is a great way to build an audience and monetize your GPT API usage.',
+				'Custom WordPress website with a new theme based on BroBarbershop and a custom booking agenda for appointments. Built with PHP 8, Vanilla JavaScript, HTML5 and CSS3.',
+			technologies: ['WordPress', 'PHP 8', 'JavaScript', 'HTML5', 'CSS3'],
+			links: [
+				{
+					type: 'Website',
+					href: 'https://cultoftheblade.com/',
+					icon: Globe
+				}
+			],
+			image: CultOfTheBladeImg,
+			video: ''
+		},
+		{
+			title: 'Filmmaker Portfolio',
+			href: 'https://eirinichatzi.com/',
+			dates: 'Nov 2026 - Nov 2026',
+			active: true,
+			description:
+				'EN: Designed and developed a portfolio website for documentary filmmaker Eirini Chatzi. The site presents her selected films, filmmaking practice, and professional background through a clear, image-led experience. Its dark, editorial visual style supports the work’s focus on human rights, gender, and political memory, while making individual projects easy to explore.',
 			technologies: [
-				'Next.js',
-				'Typescript',
-				'PostgreSQL',
-				'Prisma',
+				'PHP 8',
+				'MySQL',
+				'Javascript',
 				'TailwindCSS',
-				'Stripe',
-				'Shadcn UI',
-				'Magic UI'
+				'Wordpress 7.1.5'
 			],
 			links: [
 				{
 					type: 'Website',
-					href: 'https://chatcollect.com',
-					// icon: <Icons.globe className="size-3" />,
+					href: 'https://eirinichatzi.com/',
 					icon: Globe
-				}
+					// icon: <Icons.globe className="size-3" />,
+				},
 			],
-			image: '',
-			video: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/chat-collect.mp4'
+			image: FilmmakerPortfolioImg,
+			video: ''
 		},
 		{
-			title: 'Magic UI',
-			href: 'https://magicui.design',
-			dates: 'June 2023 - Present',
+			title: 'Music Community Platform',
+			href: '#',
+			dates: 'Oct 2026 - present',
 			active: true,
-			description: 'Designed, developed and sold animated UI components for developers.',
+			description:
+				'A music community platform demo. Music Forum is a community-focused music platform. It brings local musicians and listeners together to discover artists, share music, and participate in the local music scene. Artists can showcase their tracks for the community, while members can explore music and learn through community-provided lessons. The forum gives people a place to share instrument listings, announce gatherings, and organize open jams.',
 			technologies: [
-				'Next.js',
-				'Typescript',
-				'PostgreSQL',
-				'Prisma',
+				'Laravel 10',
+				'PHP 8.5.12',
+				'MySQL',
 				'TailwindCSS',
-				'Stripe',
-				'Shadcn UI',
-				'Magic UI'
+				'Alpine.js',
+				'Blade'
 			],
 			links: [
 				{
 					type: 'Website',
-					href: 'https://magicui.design',
-					// icon: <Icons.globe className="size-3" />,
-					icon: Globe
-				},
-				{
-					type: 'Source',
-					href: 'https://github.com/magicuidesign/magicui',
-					icon: Github
-					// icon: <Icons.github className="size-3" />,
-				}
-			],
-			image: '',
-			video: 'https://cdn.magicui.design/bento-grid.mp4'
-		},
-		{
-			title: 'llm.report',
-			href: 'https://llm.report',
-			dates: 'April 2023 - September 2023',
-			active: true,
-			description:
-				'Developed an open-source logging and analytics platform for OpenAI: Log your ChatGPT API requests, analyze costs, and improve your prompts.',
-			technologies: [
-				'Next.js',
-				'Typescript',
-				'PostgreSQL',
-				'Prisma',
-				'TailwindCSS',
-				'Shadcn UI',
-				'Magic UI',
-				'Stripe',
-				'Cloudflare Workers'
-			],
-			links: [
-				{
-					type: 'Website',
-					href: 'https://llm.report',
+					href: '#',
 					icon: Globe
 					// icon: <Icons.globe className="size-3" />,
 				},
-				{
-					type: 'Source',
-					href: 'https://github.com/dillionverma/llm.report',
-					icon: Github
-					// icon: <Icons.github className="size-3" />,
-				}
 			],
-			image: '',
-			video: 'https://cdn.llm.report/openai-demo.mp4'
+			image: MusicForumImg,
+			video: ''
 		},
-		{
-			title: 'Automatic Chat',
-			href: 'https://automatic.chat',
-			dates: 'April 2023 - March 2024',
-			active: true,
-			description:
-				'Developed an AI Customer Support Chatbot which automatically responds to customer support tickets using the latest GPT models.',
-			technologies: [
-				'Next.js',
-				'Typescript',
-				'PostgreSQL',
-				'Prisma',
-				'TailwindCSS',
-				'Shadcn UI',
-				'Magic UI',
-				'Stripe',
-				'Cloudflare Workers'
-			],
-			links: [
-				{
-					type: 'Website',
-					href: 'https://automatic.chat',
-					icon: Globe
-					// icon: <Icons.globe className="size-3" />,
-				}
-			],
-			image: '',
-			video: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/automatic-chat.mp4'
-		}
-	],
-	hackathons: [
-		{
-			title: 'Hack Western 5',
-			dates: 'November 23rd - 25th, 2018',
-			location: 'London, Ontario',
-			description:
-				'Developed a mobile application which delivered bedtime stories to children using augmented reality.',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-western.png',
-			mlh: 'https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg',
-			links: []
-		},
-		{
-			title: 'Hack The North',
-			dates: 'September 14th - 16th, 2018',
-			location: 'Waterloo, Ontario',
-			description:
-				'Developed a mobile application which delivers university campus wide events in real time to all students.',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-the-north.png',
-			mlh: 'https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg',
-			links: []
-		},
-		{
-			title: 'FirstNet Public Safety Hackathon',
-			dates: 'March 23rd - 24th, 2018',
-			location: 'San Francisco, California',
-			description:
-				'Developed a mobile application which communcicates a victims medical data from inside an ambulance to doctors at hospital.',
-			// icon: "public",
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/firstnet.png',
-			links: []
-		},
-		{
-			title: 'DeveloperWeek Hackathon',
-			dates: 'February 3rd - 4th, 2018',
-			location: 'San Francisco, California',
-			description:
-				'Developed a web application which aggregates social media data regarding cryptocurrencies and predicts future prices.',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/developer-week.jpg',
-			links: [
-				{
-					title: 'Github',
-					icon: Github,
-					// icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/cryptotrends/cryptotrends'
-				}
-			]
-		},
-		{
-			title: 'HackDavis',
-			dates: 'January 20th - 21st, 2018',
-			location: 'Davis, California',
-			description:
-				'Developed a mobile application which allocates a daily carbon emission allowance to users to move towards a sustainable environment.',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-davis.png',
-			win: 'Best Data Hack',
-			mlh: 'https://s3.amazonaws.com/logged-assets/trust-badge/2018/white.svg',
-			links: [
-				{
-					title: 'Devpost',
-					icon: Globe,
-					// icon: <Icons.globe className="h-4 w-4" />,
-					href: 'https://devpost.com/software/my6footprint'
-				},
-				{
-					title: 'ML',
-					icon: Github,
-					// icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/Wallet6/my6footprint-machine-learning'
-				},
-				{
-					title: 'iOS',
-					icon: Github,
-					// icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/Wallet6/CarbonWallet'
-				},
-				{
-					title: 'Server',
-					icon: Github,
-					// icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/Wallet6/wallet6-server'
-				}
-			]
-		},
-		{
-			title: 'ETH Waterloo',
-			dates: 'October 13th - 15th, 2017',
-			location: 'Waterloo, Ontario',
-			description:
-				'Developed a blockchain application for doctors and pharmacists to perform trustless transactions and prevent overdosage in patients.',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/eth-waterloo.png',
-			links: [
-				{
-					title: 'Organization',
-					icon: Github,
-					// icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/ethdocnet'
-				}
-			]
-		},
-		{
-			title: 'Hack The North',
-			dates: 'September 15th - 17th, 2017',
-			location: 'Waterloo, Ontario',
-			description:
-				'Developed a virtual reality application allowing users to see themselves in third person.',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-the-north.png',
-			mlh: 'https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg',
-			links: [
-				{
-					title: 'Streamer Source',
-					icon: Github,
-					// icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/justinmichaud/htn2017'
-				},
-				{
-					title: 'Client Source',
-					icon: Github,
-					// icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/dillionverma/RTSPClient'
-				}
-			]
-		},
-		{
-			title: 'Hack The 6ix',
-			dates: 'August 26th - 27th, 2017',
-			location: 'Toronto, Ontario',
-			description:
-				'Developed an open platform for people shipping items to same place to combine shipping costs and save money.',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-the-6ix.jpg',
-			mlh: 'https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg',
-			links: [
-				{
-					title: 'Source',
-					icon: Github,
-					// icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/ShareShip/ShareShip'
-				},
-				{
-					title: 'Site',
-					icon: Globe,
-					// icon: <Icons.globe className="h-4 w-4" />,
-					href: 'https://share-ship.herokuapp.com/'
-				}
-			]
-		},
-		{
-			title: 'Stupid Hack Toronto',
-			dates: 'July 23rd, 2017',
-			location: 'Toronto, Ontario',
-			description:
-				'Developed a chrome extension which tracks which facebook profiles you have visited and immediately texts your girlfriend if you visited another girls page.',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/stupid-hackathon.png',
-			links: [
-				{
-					title: 'Source',
-					icon: Github,
-					// icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/nsagirlfriend/nsagirlfriend'
-				}
-			]
-		},
-		{
-			title: 'Global AI Hackathon - Toronto',
-			dates: 'June 23rd - 25th, 2017',
-			location: 'Toronto, Ontario',
-			description:
-				'Developed a python library which can be imported to any python game and change difficulty of the game based on real time emotion of player. Uses OpenCV and webcam for facial recognition, and a custom Machine Learning Model trained on a [Kaggle Emotion Dataset](https://www.kaggle.com/c/challenges-in-representation-learning-facial-expression-recognition-challenge/leaderboard) using [Tensorflow](https://www.tensorflow.org/Tensorflow) and [Keras](https://keras.io/). This project recieved 1st place prize at the Global AI Hackathon - Toronto and was also invited to demo at [NextAI Canada](https://www.nextcanada.com/next-ai).',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/global-ai-hackathon.jpg',
-			win: '1st Place Winner',
-			links: [
-				{
-					title: 'Article',
-					icon: Globe,
-					// icon: <Icons.globe className="h-4 w-4" />,
-					href: 'https://syncedreview.com/2017/06/26/global-ai-hackathon-in-toronto/'
-				},
-				{
-					title: 'Source',
-					icon: Github,
-					// icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/TinySamosas/'
-				}
-			]
-		},
-		{
-			title: 'McGill AI for Social Innovation Hackathon',
-			dates: 'June 17th - 18th, 2017',
-			location: 'Montreal, Quebec',
-			description: 'Developed realtime facial microexpression analyzer using AI',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/ai-for-social-good.jpg',
-			links: []
-		},
-		{
-			title: 'Open Source Circular Economy Days Hackathon',
-			dates: 'June 10th, 2017',
-			location: 'Toronto, Ontario',
-			description:
-				"Developed a custom admin interface for food waste startup <a href='http://genecis.co/'>Genecis</a> to manage their data and provide analytics.",
-			image:
-				'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/open-source-circular-economy-days.jpg',
-			win: '1st Place Winner',
-			links: [
-				{
-					title: 'Source',
-					icon: Github,
-					// icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/dillionverma/genecis'
-				}
-			]
-		},
-		{
-			title: "Make School's Student App Competition 2017",
-			dates: 'May 19th - 21st, 2017',
-			location: 'International',
-			description: 'Improved PocketDoc and submitted to online competition',
-			image:
-				'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png',
-			win: 'Top 10 Finalist | Honourable Mention',
-			links: [
-				{
-					title: 'Medium Article',
-					icon: Github,
-					// icon: <Icons.globe className="h-4 w-4" />,
-					href: 'https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a'
-				},
-				{
-					title: 'Devpost',
-					icon: Globe,
-					// icon: <Icons.globe className="h-4 w-4" />,
-					href: 'https://devpost.com/software/pocketdoc-react-native'
-				},
-				{
-					title: 'YouTube',
-					icon: Youtube,
-					// icon: <Icons.youtube className="h-4 w-4" />,
-					href: 'https://www.youtube.com/watch?v=XwFdn5Rmx68'
-				},
-				{
-					title: 'Source',
-					icon: Github,
-					href: 'https://github.com/dillionverma/pocketdoc-react-native'
-				}
-			]
-		},
-		{
-			title: 'HackMining',
-			dates: 'May 12th - 14th, 2017',
-			location: 'Toronto, Ontario',
-			description: 'Developed neural network to optimize a mining process',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-mining.png',
-			links: []
-		},
-		{
-			title: 'Waterloo Equithon',
-			dates: 'May 5th - 7th, 2017',
-			location: 'Waterloo, Ontario',
-			description:
-				'Developed Pocketdoc, an app in which you take a picture of a physical wound, and the app returns common solutions or cures to the injuries or diseases.',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/waterloo-equithon.png',
-			links: [
-				{
-					title: 'Devpost',
-					icon: Globe,
-					// icon: <Icons.globe className="h-4 w-4" />,
-					href: 'https://devpost.com/software/pocketdoc-react-native'
-				},
-				{
-					title: 'YouTube',
-					icon: Youtube,
-					// icon: <Icons.youtube className="h-4 w-4" />,
-					href: 'https://www.youtube.com/watch?v=XwFdn5Rmx68'
-				},
-				{
-					title: 'Source',
-					icon: Github,
-					//   // icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/dillionverma/pocketdoc-react-native'
-				}
-			]
-		},
-		{
-			title: 'SpaceApps Waterloo',
-			dates: 'April 28th - 30th, 2017',
-			location: 'Waterloo, Ontario',
-			description:
-				'Developed Earthwatch, a web application which allows users in a plane to virtually see important points of interest about the world below them. They can even choose to fly away from their route and then fly back if they choose. Special thanks to CesiumJS for providing open source world and plane models.',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/space-apps.png',
-			links: [
-				{
-					title: 'Source',
-					icon: Github,
-					//   // icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/dillionverma/earthwatch'
-				}
-			]
-		},
-		{
-			title: 'MHacks 9',
-			dates: 'March 24th - 26th, 2017',
-			location: 'Ann Arbor, Michigan',
-			description:
-				'Developed Super Graphic Air Traffic, a VR website made to introduce people to the world of air traffic controlling. This project was built completely using THREE.js as well as a node backend server.',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/mhacks-9.png',
-			mlh: 'https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg',
-			links: [
-				{
-					title: 'Source',
-					icon: Github,
-					//   // icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/dillionverma/threejs-planes'
-				}
-			]
-		},
-		{
-			title: 'StartHacks I',
-			dates: 'March 4th - 5th, 2017',
-			location: 'Waterloo, Ontario',
-			description:
-				'Developed at StartHacks 2017, Recipic is a mobile app which allows you to take pictures of ingredients around your house, and it will recognize those ingredients using ClarifAI image recognition API and return possible recipes to make. Recipic recieved 1st place at the hackathon for best pitch and hack.',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/starthacks.png',
-			win: '1st Place Winner',
-			mlh: 'https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg',
-			links: [
-				{
-					title: 'Source (Mobile)',
-					icon: Github,
-					//   // icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/mattBlackDesign/recipic-ionic'
-				},
-				{
-					title: 'Source (Server)',
-					icon: Github,
-					//   // icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/mattBlackDesign/recipic-rails'
-				}
-			]
-		},
-		{
-			title: 'QHacks II',
-			dates: 'February 3rd - 5th, 2017',
-			location: 'Kingston, Ontario',
-			description: 'Developed a mobile game which enables city-wide manhunt with random lobbies',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/qhacks.png',
-			mlh: 'https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg',
-			links: [
-				{
-					title: 'Source (Mobile)',
-					icon: Github,
-					//   // icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/dillionverma/human-huntr-react-native'
-				},
-				{
-					title: 'Source (API)',
-					icon: Github,
-					//   // icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/mattBlackDesign/human-huntr-rails'
-				}
-			]
-		},
-		{
-			title: 'Terrible Hacks V',
-			dates: 'November 26th, 2016',
-			location: 'Waterloo, Ontario',
-			description:
-				'Developed a mock of Windows 11 with interesting notifications and functionality',
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/terrible-hacks-v.png',
-			links: [
-				{
-					title: 'Source',
-					icon: Github,
-					//   // icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/justinmichaud/TerribleHacks2016-Windows11'
-				}
-			]
-		},
-		{
-			title: 'Portal Hackathon',
-			dates: 'October 29, 2016',
-			location: 'Kingston, Ontario',
-			description:
-				"Developed an internal widget for uploading assignments using Waterloo's portal app",
-			image: 'https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/portal-hackathon.png',
-			links: [
-				{
-					title: 'Source',
-					icon: Github,
-					//   // icon: <Icons.github className="h-4 w-4" />,
-					href: 'https://github.com/UWPortalSDK/crowmark'
-				}
-			]
-		}
+
 	]
 };

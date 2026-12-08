@@ -5,13 +5,14 @@
 	import { ChevronRightIcon } from 'lucide-svelte';
 	import { quartOut } from 'svelte/easing';
 	import { slide } from 'svelte/transition';
-	export let logoUrl: string = '';
+	export let logoUrl: string | null = null;
 	export let company: string = '';
 	export let title: string = '';
 	export let subtitle: string = '';
 	export let href: string = '';
 	export let badges: string[]=[''];
 	export let description: string = '';
+	export let location: string = '';
 	export let start: string = '';
 	export let end: string = '';
 	let isExpanded = false;
@@ -62,11 +63,16 @@
 				{#if title}
 					<div class="font-sans text-xs">{title}</div>
 				{/if}
+				{#if location}
+					<div class="text-xs text-muted-foreground">
+						{location}
+					</div>
+				{/if}
 			</div>
 			{#if description}
 				{#if isExpanded}
 					<div
-						class="mt-2 text-xs sm:text-sm"
+						class="mt-2 text-xs sm:text-sm justify-end whitespace-pre-line"
 						transition:slide={{
 							duration: 700,
 							easing: quartOut

@@ -17,23 +17,23 @@
 
 <!-- Card -->
 <div
-	class="flex h-full flex-col overflow-hidden border transition-all duration-300 ease-out hover:shadow-lg rounded-lg bg-card text-card-foreground"
+	class="flex h-full flex-col overflow-hidden border transition-all duration-300 ease-out hover:shadow-lg rounded-lg bg-card text-card-foreground p-5"
 >
-	<a href={href || '#'} class="block cursor-pointer">
+	<a href={href || '#'} class="cursor-pointer flex justify-center">
 		{#if video}
 			<video
-				class="pointer-events-none mx-auto h-40 w-full object-cover object-top"
+				class="pointer-events-none mx-auto h-40 object-cover object-top"
 				src={video}
 				autoplay
 				loop
 				muted
 			></video>
 		{:else}
-			<img class="h-40 w-full overflow-hidden object-cover object-top" src={image} alt={title} />
+			<img class="h-40 overflow-hidden object-cover object-top" src={image} alt={title} />
 		{/if}
 	</a>
 	<!-- Card Header -->
-	<div class="px-2 flex flex-col">
+	<div class="pt-3 px-2 flex flex-col">
 		<div class="space-y-1">
 			<!-- Card Title -->
 			<div class="mt-1 text-base">{title}</div>
