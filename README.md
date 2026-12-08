@@ -4,7 +4,8 @@ Build with Svelte, [shadcn-svelte](https://www.shadcn-svelte.com) and [Svelte-An
 
 ## Features
 ---
-- Setup only takes a few minutes by editing the [single config file](https://github.com/SikandarJODD/portfolio-template/blob/main/src/lib/data/resume.ts)
+- Setup only takes a few minutes by editing the [single config file]
+(https://github.com/SikandarJODD/portfolio-template/blob/main/src/lib/data/resume.ts)
 - Built using SvelteKit, Typescript, Shadcn/UI, TailwindCSS, Svelte - Motion, Svelte Animations
 - Responsive for different devices
 - Optimized for Svelte and Vercel
