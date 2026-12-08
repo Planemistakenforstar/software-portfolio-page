@@ -33,6 +33,9 @@ const config = {
 		}),
 		paths: {
 			base: '/software-portfolio-page'
+		},
+		prerender: {
+			handleHttpError: () => {}
 		}
 	}
 };
