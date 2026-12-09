@@ -2,20 +2,36 @@
 	import * as Avatar from '$lib/components/ui/avatar';
 	import { Badge } from '$lib/components/ui/badge';
 	import { cn } from '$lib/utils';
+	import { m } from '$lib/paraglide/messages.js';
 	import { ChevronRightIcon } from 'lucide-svelte';
 	import { quartOut } from 'svelte/easing';
 	import { slide } from 'svelte/transition';
-	export let logoUrl: string | null = null;
-	export let company: string = '';
-	export let title: string = '';
-	export let subtitle: string = '';
-	export let href: string = '';
-	export let badges: string[]=[''];
-	export let description: string = '';
-	export let location: string = '';
-	export let start: string = '';
-	export let end: string = '';
-	let isExpanded = false;
+	interface Props {
+		logoUrl?: string | null;
+		company?: string;
+		title?: string;
+		subtitle?: string;
+		href?: string;
+		badges?: string[];
+		description?: string;
+		location?: string;
+		start?: string;
+		end?: string;
+	}
+
+	let {
+		logoUrl = null,
+		company = '',
+		title = '',
+		subtitle = '',
+		href = '',
+		badges = [''],
+		description = '',
+		location = '',
+		start = '',
+		end = ''
+	}: Props = $props();
+	let isExpanded = $state(false);
 
 	let handleClick = (e: MouseEvent) => {
 		if (description) {
@@ -25,7 +41,7 @@
 	};
 </script>
 
-<a href={href || '#'} on:click={handleClick}>
+<a href={href || '#'} onclick={handleClick}>
 	<div class="flex rounded-lg bg-card text-card-foreground">
 		<div class="flex-none">
 			<Avatar.Root class="bg-muted-background m-auto size-12 border dark:bg-foreground">
@@ -57,7 +73,7 @@
 						/>
 					</h3>
 					<div class="text-right text-xs tabular-nums text-muted-foreground sm:text-sm">
-						{start} - {end || 'Present'}
+						{start} - {end || m.present()}
 					</div>
 				</div>
 				{#if title}

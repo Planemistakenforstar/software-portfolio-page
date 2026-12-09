@@ -11,10 +11,10 @@ const config = {
 			padding: '2rem',
 			screens: {
 				'2xl': '1400px',
-				'xl': '1200px',
-				'lg': '992px',
-				'md': '768px',
-				'sm': '576px'
+				xl: '1200px',
+				lg: '992px',
+				md: '768px',
+				sm: '576px'
 			}
 		},
 		extend: {

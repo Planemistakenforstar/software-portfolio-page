@@ -1,13 +1,19 @@
 <script lang="ts">
-	import { DATA } from '$lib/data/resume';
+	import { getResume } from '$lib/data/resume';
 	import Dock from '../magic/Dock.svelte';
 	import DockIcon from '../magic/DockIcon.svelte';
 	import * as Tooltip from '$lib/components/ui/tooltip';
 	import Separator from '$lib/components/ui/separator/separator.svelte';
 	import ModeToggle from './ModeToggle.svelte';
 	import Button from '$lib/components/ui/button/button.svelte';
-	import { mode } from 'mode-watcher';
-	$: theme = $mode;
+	import { Languages } from 'lucide-svelte';
+	import { getLocale, setLocale } from '$lib/paraglide/runtime.js';
+	import { m } from '$lib/paraglide/messages.js';
+	const DATA = getResume(getLocale());
+
+	function switchLanguage() {
+		setLocale(getLocale() === 'en' ? 'el' : 'en');
+	}
 </script>
 
 <div
@@ -18,57 +24,93 @@
 	></div>
 	<Dock
 		class="pointer-events-auto relative z-50 mx-auto flex h-full min-h-full transform-gpu items-center gap-0.5 rounded-full bg-background px-1 [box-shadow:0_0_0_1px_rgba(0,0,0,.03),0_2px_4px_rgba(0,0,0,.05),0_12px_24px_rgba(0,0,0,.05)] dark:[border:1px_solid_rgba(255,255,255,.1)] dark:[box-shadow:0_-20px_80px_-20px_#ffffff1f_inset] sm:gap-1 md:gap-2 "
-		let:magnification
-		let:distance
-		let:mouseX
+		
+		
+		
 	>
-		{#each DATA.navbar as item}
+		{#snippet children({ magnification, distance, mouseX })}
+				{#each DATA.navbar as item}
+				<DockIcon {magnification} {mouseX} {distance}>
+					<Tooltip.Root openDelay={300}>
+						<Tooltip.Trigger asChild let:builder>
+							<Button
+								builders={[builder]}
+								href={item.href}
+								variant="ghost"
+								size="icon"
+								class="size-12 rounded-full"
+							>
+								<!-- <item.icon class="size-4" /> -->
+								<item.icon class="size-[18px]" strokeWidth={1.5} />
+							</Button>
+						</Tooltip.Trigger>
+						<Tooltip.Content>
+							<p>{item.label}</p>
+						</Tooltip.Content>
+					</Tooltip.Root>
+				</DockIcon>
+			{/each}
+			<Separator orientation="vertical" class="h-full" />
+			{#each Object.entries(DATA.contact.social)
+				.filter(([_, social]) => social.navbar)
+				.map(([_, social]) => social) as social}
+				<DockIcon {magnification} {mouseX} {distance}>
+					<Tooltip.Root openDelay={300}>
+						<Tooltip.Trigger asChild let:builder>
+							<Button
+								builders={[builder]}
+								href={social.url}
+								variant="ghost"
+								size="icon"
+								class="size-12 rounded-full"
+							>
+								<!-- <svelte:component this={social.icon} class="size-4" strokeWidth={1.5} /> -->
+								<img src={social.icon} class="size-[18px] dark:hidden" alt={social.name} />
+								{#if social?.dark_icon}
+									<img
+										src={social.dark_icon}
+										class="hidden size-[18px] dark:block"
+										alt={social.name}
+									/>
+								{/if}
+							</Button>
+						</Tooltip.Trigger>
+						<Tooltip.Content>
+							<p>{social.name}</p>
+						</Tooltip.Content>
+					</Tooltip.Root>
+				</DockIcon>
+			{/each}
+			<Separator orientation="vertical" class="h-full py-2" />
 			<DockIcon {magnification} {mouseX} {distance}>
 				<Tooltip.Root openDelay={300}>
-					<Tooltip.Trigger>
-						<Button href={item.href} variant="ghost" size="icon" class="size-12 rounded-full">
-							<!-- <item.icon class="size-4" /> -->
-							<svelte:component this={item.icon} class="size-[18px]" strokeWidth={1.5} />
+					<Tooltip.Trigger asChild let:builder>
+						<Button
+							builders={[builder]}
+							onclick={switchLanguage}
+							aria-label={m.switch_language()}
+							variant="ghost"
+							size="icon"
+							class="size-12 rounded-full"
+						>
+							<Languages class="size-[18px]" aria-hidden="true" />
 						</Button>
 					</Tooltip.Trigger>
 					<Tooltip.Content>
-						<p>{item.label}</p>
+						<p>{m.switch_language()}</p>
 					</Tooltip.Content>
 				</Tooltip.Root>
 			</DockIcon>
-		{/each}
-		<Separator orientation="vertical" class="h-full" />
-		{#each Object.entries(DATA.contact.social)
-			.filter(([_, social]) => social.navbar)
-			.map(([_, social]) => social) as social}
 			<DockIcon {magnification} {mouseX} {distance}>
 				<Tooltip.Root openDelay={300}>
-					<Tooltip.Trigger>
-						<Button href={social.url} variant="ghost" size="icon" class="size-12 rounded-full">
-							<!-- <svelte:component this={social.icon} class="size-4" strokeWidth={1.5} /> -->
-							{#if social?.dark_icon && theme === 'dark'}
-								<img src={social?.dark_icon} class="size-4" alt={social.name} />
-							{:else}
-								<img src={social.icon} class="size-[18px]" alt={social.name} />
-							{/if}
-						</Button>
+					<Tooltip.Trigger asChild let:builder>
+						<ModeToggle builders={[builder]} />
 					</Tooltip.Trigger>
 					<Tooltip.Content>
-						<p>{social.name}</p>
+						<p>{m.theme_label()}</p>
 					</Tooltip.Content>
 				</Tooltip.Root>
 			</DockIcon>
-		{/each}
-		<Separator orientation="vertical" class="h-full py-2" />
-		<DockIcon {magnification} {mouseX} {distance}>
-			<Tooltip.Root openDelay={300}>
-				<Tooltip.Trigger>
-					<ModeToggle />
-				</Tooltip.Trigger>
-				<Tooltip.Content>
-					<p>Theme</p>
-				</Tooltip.Content>
-			</Tooltip.Root>
-		</DockIcon>
-	</Dock>
+					{/snippet}
+		</Dock>
 </div>

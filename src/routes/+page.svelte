@@ -1,12 +1,16 @@
-<script>
+<script lang="ts">
 	import BlurFade from '$lib/components/magic/BlurFade.svelte';
 	import HackathonCard from '$lib/components/portfolio/HackathonCard.svelte';
 	import ProjectCard from '$lib/components/portfolio/ProjectCard.svelte';
 	import ResumeCard from '$lib/components/portfolio/ResumeCard.svelte';
 	import * as Avatar from '$lib/components/ui/avatar';
 	import Badge from '$lib/components/ui/badge/badge.svelte';
-	import { DATA } from '$lib/data/resume';
+	import { getResume } from '$lib/data/resume';
+	import { getLocale } from '$lib/paraglide/runtime.js';
+	import { m } from '$lib/paraglide/messages.js';
 	import { marked } from 'marked';
+	const locale = getLocale();
+	const DATA = getResume(locale);
 	let BLUR_FADE_DELAY = 0.04;
 </script>
 
@@ -18,7 +22,7 @@
 	<meta property="og:url" content={DATA.url} />
 	<meta property="og:site_name" content={DATA.name} />
 	<meta property="og:image" content={DATA.img} />
-	<meta property="og:locale" content="en_US" />
+	<meta property="og:locale" content={locale === 'el' ? 'el_GR' : 'en_US'} />
 	<meta property="og:type" content="website" />
 	<meta name="robots" content="index, follow" />
 	<meta
@@ -41,10 +45,10 @@
 					<BlurFade
 						delay={BLUR_FADE_DELAY}
 						class="text-3xl font-bold  sm:text-5xl xl:text-6xl/none"
-						yOffset={8}>Hi, I'm Orestis 👋</BlurFade
+						yOffset={8}>{m.hero_greeting({ name: DATA.name })}</BlurFade
 					>
 					<BlurFade class="max-w-[600px] md:text-xl" delay={BLUR_FADE_DELAY}
-						>Full-Stack Software Engineer. I love building things and helping people. </BlurFade
+						>{m.hero_subtitle()}</BlurFade
 					>
 				</div>
 				<BlurFade delay={BLUR_FADE_DELAY}>
@@ -58,7 +62,7 @@
 	</section>
 	<section id="about">
 		<BlurFade delay={BLUR_FADE_DELAY}>
-			<h2 class="text-xl font-bold">About</h2>
+			<h2 class="text-xl font-bold">{m.about_heading()}</h2>
 		</BlurFade>
 		<BlurFade delay={BLUR_FADE_DELAY * 1.4}>
 			<div
@@ -71,7 +75,7 @@
 	<section id="work">
 		<div class="flex min-h-0 flex-col gap-y-3">
 			<BlurFade delay={BLUR_FADE_DELAY}>
-				<h2 class="text-xl font-bold">Work Experience</h2>
+				<h2 class="text-xl font-bold">{m.work_heading()}</h2>
 			</BlurFade>
 			{#each DATA.work as work, id}
 				<BlurFade delay={BLUR_FADE_DELAY * 1.2 + id * 0.05}>
@@ -83,7 +87,7 @@
 	<section id="education">
 		<div class="flex min-h-0 flex-col gap-y-3">
 			<BlurFade delay={BLUR_FADE_DELAY}>
-				<h2 class="text-xl font-bold">Education</h2>
+				<h2 class="text-xl font-bold">{m.education_heading()}</h2>
 			</BlurFade>
 			{#each DATA.education as edu, id}
 				<BlurFade delay={BLUR_FADE_DELAY * 1.2 + id * 0.05}>
@@ -102,7 +106,7 @@
 	<section id="skills">
 		<div class="flex min-h-0 flex-col gap-y-3">
 			<BlurFade delay={BLUR_FADE_DELAY}>
-				<h2 class="text-xl font-bold">Skills</h2>
+				<h2 class="text-xl font-bold">{m.skills_heading()}</h2>
 			</BlurFade>
 			<div class="flex flex-wrap gap-1">
 				{#each DATA.skills as skill, id}
@@ -119,15 +123,14 @@
 				<div class="flex flex-col items-center justify-center space-y-4 text-center">
 					<div class="space-y-2">
 						<div class="inline-block rounded-lg bg-foreground px-3 py-1 text-sm text-background">
-							My Projects
+							{m.projects_label()}
 						</div>
 						<h2 class="text-3xl font-bold sm:text-5xl">
-							Check out my latest work
+							{m.projects_heading()}
 						</h2>
 						<p
 							class="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-							I&apos;ve worked on a variety of projects, from simple websites to complex web
-							applications. Here are a few of my favorites.
+							{m.projects_description()}
 						</p>
 					</div>
 				</div>
@@ -155,17 +158,11 @@
 			<BlurFade delay={BLUR_FADE_DELAY}>
 				<div class="flex flex-col items-center justify-center space-y-4 text-center">
 					<div class="space-y-2">
-						<h2 class="text-3xl font-bold sm:text-5xl">I like building things</h2>
+						<h2 class="text-3xl font-bold sm:text-5xl">{m.building_heading()}</h2>
 						<p
 							class="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed"
 						>
-							Moreover, because of the reason I come from a total different background than programming,
-							I have a more clear and nitid eye for graphic design and user experience.
-							I have worked with agencies, startups and companies to create beautiful and functional websites and applications.
-							Moreover, I never stop learning or reject the new technologies that are coming out.
-							Therefore, this website is built with SvelteKit, TailwindCSS, TypeScript and Vite.
-							I also use Github Actions for CI/CD and OVHcloud for hosting. I also use a bit of Lovable for working on my projects 
-							and a bit of Figma for designing my projects.
+							{m.building_description()}
 						</p>
 					</div>
 				</div>
@@ -178,14 +175,13 @@
 			<BlurFade delay={BLUR_FADE_DELAY * 2}>
 				<div class="space-y-3">
 					<div class="inline-block rounded-lg bg-foreground px-3 py-1 text-sm text-background">
-						Contact
+						{m.contact_label()}
 					</div>
-					<h2 class="text-3xl font-bold sm:text-5xl">Get in Touch</h2>
+					<h2 class="text-3xl font-bold sm:text-5xl">{m.contact_heading()}</h2>
 					<p
 						class="mx-auto max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed"
 					>
-						Want to chat? Just shoot me a dm
-						and I&apos;ll respond whenever I can. I will ignore all soliciting.
+						{m.contact_description()}
 					</p>
 				</div>
 			</BlurFade>
