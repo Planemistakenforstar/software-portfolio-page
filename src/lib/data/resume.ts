@@ -27,7 +27,7 @@ export let DATA = {
 	name: 'Orestis Synefakoulis',
 	initials: 'OS',
 	url: 'https://github.com/Planemistakenforstar/',
-	img: 'https://i.pinimg.com/736x/9e/dc/a6/9edca66eba199828bda2dbaf35642154.jpg',
+	img: avatarImg,
 	location: 'Athens, Greece',
 	locationLink: 'https://www.google.com/maps/place/Athens,+Greece',
 	description: 'Full-stack engineer.',
