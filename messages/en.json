@@ -1,8 +1,8 @@
 {
 	"$schema": "https://inlang.com/schema/inlang-message-format",
 	"switch_language": "Switch language to Greek",
-	"hero_greeting": "Hi, I'm {name} 👋",
-	"hero_subtitle": "Full-Stack Software Engineer. I love building things and helping people.",
+	"hero_greeting": "Hi, I'm {name}",
+	"hero_subtitle": "Full-Stack Software Engineer.",
 	"about_heading": "About",
 	"work_heading": "Work Experience",
 	"education_heading": "Education",

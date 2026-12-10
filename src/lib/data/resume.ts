@@ -25,32 +25,27 @@ import type { Locale } from '$lib/paraglide/runtime.js';
 // Your resume data
 export let DATA = {
 	name: 'Orestis Synefakoulis',
-	initials: 'SB',
-	url: 'https://github.com/SikandarJODD',
+	initials: 'OS',
+	url: 'https://github.com/Planemistakenforstar/',
 	img: 'https://i.pinimg.com/736x/9e/dc/a6/9edca66eba199828bda2dbaf35642154.jpg',
 	location: 'Athens, Greece',
-	locationLink: 'https://www.google.com/maps/place/mumbai',
-	description:
-		'Software Engineer turned Entrepreneur. I love building things and helping people. Very active on Twitter.',
-	summary: `My name is Orestis and I am from Greece. I was born in 1994 and from the summer of 2020 I have been relocated in Greece, after living 8 years in Barcelona, Spain.
+	locationLink: 'https://www.google.com/maps/place/Athens,+Greece',
+	description: 'Full-stack engineer.',
+	summary: `
+My name is Orestis and I am from Greece. I was born in 1994 and, after living in Barcelona, Spain for eight years, I relocated back to Greece in the summer of 2020.
 
-As regarding the languages, I speak Spanish, English and Greek. Greek is my mother tongue and I have to say that for the part of not being born as a Spanish-speaking person, I deem that I surely speak better Spanish than English after spending almost a decade in Spain.
+I speak Spanish, English and Greek. Greek is my mother tongue. Although I did not grow up speaking Spanish, I consider my Spanish stronger than my English after spending almost a decade in Spain.
 
-During my first year abroad in which I learned spanish, I registered for a Higher Technician Diploma in Graphic Design and Editorial Production (Salesians de Sarria). Thence was the beginning of my first contact with the world of programming. I had a subject which was more centered to Web Design and basic coding principles, and more or less that's how I got into HTML5, CSS3, and a bit of JavaScript.
+During my first year abroad, while learning Spanish, I enrolled in a Higher Technician Diploma in Graphic Design and Editorial Production at Salesians de Sarria.
 
-As a person, I am proactive, passionate, hard-working, patient and resolute. Therefore, I always manage to be efficient with my time management, well organized and meticulous in order to attain a methodic and productive state day to day. I always try to separate my professional life from my personal since I believe that one must set boundaries to establish a balance between satisfying personal and professional needs. My aspiration as a programmer was never to be the best, but at the very least, to be able to collaborate and contribute new ideas and innovation.
+That marked my first real contact with programming. I took a subject focused on web design and basic coding principles, and that experience introduced me to HTML5, CSS3 and a little JavaScript.
 
-I believe in teamwork, but I am also highly autonomous and capable of taking on major responsibilities, as I have been working as a programmer for approximately 9 years. That being said, I prefer to approach my career with a willingness to take on new challenges, expanding my knowledge, accelerating my learning, and sharpening my perception both as a professional and, above all, as a human being.
+As a person, I am proactive, passionate, hard-working, patient and determined. I try to keep my professional and personal lives separate because clear boundaries help me balance personal and professional needs.
 
-Moving into the more technical details of why I am writing this letter, I enjoy programming and designing architectures tailored for web and software applications. I focus on projects that improve user experience, interfaces, and infrastructure, aiming to build an ecosystem that does more than just work in production.
+My ambition as a programmer was never to be the best, but to collaborate effectively and contribute new ideas and innovation.
 
-Furthermore, from my point of view, this ecosystem must be maintainable, durable, and viable for the long-term success of a business. Finally, to conclude this section, it is not that I don't believe in AI—far from it. I do use it on a daily basis, but with great caution and care. I always try to understand exactly why, where, and how I should apply it.
-
-From what I have experienced as a programmer, there was an era when people asked questions, consulted forums, read, and thoroughly documented and questioned many technical programming concepts. Now, we are drowning in an ocean of information, and I sometimes believe it is better to focus on the real knowledge a person possesses rather than on what Claude or any other LLM generates. I am trying to truly reflect my opinion on this matter because, as time goes by, we must stay alert; otherwise, in a few years, we will lack the genuine knowledge of how ICT ecosystems actually work.
-
-At this time, I have decided to submit my CV because I believe my profile aligns with the technical requirements for this job opening as a Front-end or Full Stack Developer. I have tried to be as detailed and clear as possible regarding my aspirations and how I can adapt to either a small or large team.
-
-Sincerely, Orestis`,
+I approach my career with a willingness to take on new challenges, expand my knowledge, learn faster and sharpen my perspective as both a professional and, above all, a person.
+`,
 	avatarUrl: avatarImg,
 	skills: [
 		'C#',
@@ -78,7 +73,7 @@ Sincerely, Orestis`,
 	],
 	navbar: [
 		{ href: '#', icon: HomeIcon, label: 'Home' },
-		{ href: '#', icon: CodeIcon, label: 'Projects' }
+		{ href: '/#projects', icon: CodeIcon, label: 'Projects' }
 	],
 	contact: {
 		email: 'orissin26@gmail.com',
@@ -105,7 +100,7 @@ Sincerely, Orestis`,
 				url: 'mailto:orissin26@gmail.com',
 				// // icon: Icons.email,
 				icon: GmailSvg,
-				navbar: false,
+				navbar: true,
 				dark_icon: GmailDarkSvg
 			}
 		}
@@ -266,7 +261,7 @@ Built and optimized responsive websites and digital assets to align with diverse
 			dates: 'Nov 2026 - Nov 2026',
 			active: true,
 			description:
-				'EN: Designed and developed a portfolio website for documentary filmmaker Eirini Chatzi. The site presents her selected films, filmmaking practice, and professional background through a clear, image-led experience. Its dark, editorial visual style supports the work’s focus on human rights, gender, and political memory, while making individual projects easy to explore.',
+				'Designed and developed a portfolio website for documentary filmmaker Eirini Chatzi. The site presents her selected films, filmmaking practice and professional background through a clear, image-led experience. Its dark, editorial visual style supports the work’s focus on human rights, gender and political memory, while making individual projects easy to explore.',
 			technologies: ['PHP 8', 'MySQL', 'Javascript', 'TailwindCSS', 'Wordpress 7.1.5'],
 			links: [
 				{
@@ -304,14 +299,14 @@ Built and optimized responsive websites and digital assets to align with diverse
 const greekWork = [
 	{
 		location: 'Αθήνα, Ελλάδα',
-		title: 'Full-stack / Προγραμματιστής λογισμικού',
+		title: 'Full-stack / προγραμματιστής λογισμικού',
 		start: 'Μάρτιος 2026',
 		end: 'Οκτώβριος 2026',
-		description: `Ανάπτυξη ιστοσελίδων και λογισμικού σε frontend και backend με .NET 9-10/C#, ερωτήματα SQL και μεταφορά δεδομένων, SSMS 2022, Python για προσαρμοσμένα LLM, Azure Vision, GitHub Copilot (Claude, GPT-5 κ.ά.) και agentic workflows.
+		description: `Ανάπτυξη ιστοσελίδων και λογισμικού σε frontend και backend με .NET 9-10/C#, ερωτήματα SQL και μεταφορά δεδομένων, SSMS 2022, Python για προσαρμοσμένα LLM, Azure Vision, GitHub Copilot (Claude, GPT-5 κ.ά.) και ροές εργασίας agentic.
 
-Εργασία με Razor, React 18/19, Vite, TypeScript, API και έλεγχο εκδόσεων με GitHub και Azure.
+Εργασία με Razor, React 18/19, Vite, TypeScript, APIs και έλεγχο εκδόσεων με GitHub και Azure.
 
-Διαχείριση και ανάπτυξη πολλών εταιρικών προϊόντων σε IIS, Windows PowerShell και εφαρμογές τερματικού για μαζικό συγχρονισμό και ενημέρωση δεδομένων.
+Διαχείριση και διάθεση πολλών εταιρικών προϊόντων σε IIS και Windows PowerShell, καθώς και εφαρμογών τερματικού για υπολογιστές γραφείου για μαζικό συγχρονισμό και ενημέρωση δεδομένων.
 
 Υλοποίηση ερωτημάτων Power BI για εταιρικές αναφορές δεδομένων.`
 	},
@@ -324,7 +319,7 @@ const greekWork = [
 
 Εργασία με Agile μεθοδολογίες μέσω Jira και έλεγχο εκδόσεων με GitLab και SourceTree.
 
-Unit testing με React Testing Library και Jest. Χρήση Node.js, npm και Vite.`
+Δοκιμές μονάδων με React Testing Library και Jest. Χρήση Node.js, npm και Vite.`
 	},
 	{
 		location: 'Βαρκελώνη, Ισπανία',
@@ -335,7 +330,7 @@ Unit testing με React Testing Library και Jest. Χρήση Node.js, npm κ�
 
 Εργασία με Agile μεθοδολογίες μέσω Jira και έλεγχο εκδόσεων με Subversion (SVN).
 
-Χρήση Linux terminal και Docker για CI/CD (Συνεχή Ενσωμάτωση/Συνεχή Παράδοση).`
+Χρήση του τερματικού Linux και του Docker για CI/CD (Συνεχής Ενσωμάτωση/Συνεχής Ανάπτυξη).`
 	},
 	{
 		location: 'Βαρκελώνη, Ισπανία',
@@ -348,7 +343,7 @@ Unit testing με React Testing Library και Jest. Χρήση Node.js, npm κ�
 	},
 	{
 		location: 'Βαρκελώνη, Ισπανία',
-		title: 'Web designer / προγραμματιστής',
+		title: 'Σχεδιαστής / προγραμματιστής ιστοσελίδων',
 		start: 'Ιανουάριος 2017',
 		end: 'Μάιος 2017',
 		description: `Δημιουργία responsive landing pages, στατικών ιστοσελίδων και ενημερωτικών email για πελάτες όπως η CaixaBank και το Port Forum.
@@ -359,7 +354,7 @@ Unit testing με React Testing Library και Jest. Χρήση Node.js, npm κ�
 	},
 	{
 		location: 'Βαρκελώνη, Ισπανία',
-		title: 'Πρακτική άσκηση: Web designer / προγραμματιστής',
+		title: 'Πρακτική άσκηση: σχεδιαστής / προγραμματιστής ιστοσελίδων',
 		start: 'Οκτώβριος 2015',
 		end: 'Μάρτιος 2016',
 		description: `Σχεδιασμός και ανάπτυξη ιστοσελίδων για ηλεκτρονική πλατφόρμα πώλησης βιντεοπαιχνιδιών.
@@ -370,7 +365,7 @@ Unit testing με React Testing Library και Jest. Χρήση Node.js, npm κ�
 	},
 	{
 		location: 'Βαρκελώνη, Ισπανία',
-		title: 'Freelance σχεδιασμός ιστοσελίδων',
+		title: 'Freelance σχεδιαστής ιστοσελίδων',
 		start: 'Απρίλιος 2015',
 		end: 'Φεβρουάριος 2016',
 		description: `Σχεδιασμός και ανάπτυξη ιστοσελίδων για εταιρεία ψηφιακού μάρκετινγκ.
@@ -380,9 +375,12 @@ Unit testing με React Testing Library και Jest. Χρήση Node.js, npm κ�
 ];
 
 const greekEducation = [
-	{ degree: 'Ανώτερος τίτλος σπουδών στον Γραφιστικό Σχεδιασμό και την Εκδοτική Παραγωγή' },
-	{ degree: 'Ανώτερος τίτλος σπουδών στον Προγραμματισμό με HTML5, CSS3, JavaScript και PHP/MySQL' },
-	{ degree: 'Bootcamp React.js — Fernando Herrera, από αρχάριος σε expert' }
+	{ degree: 'Ανώτερος κύκλος επαγγελματικής κατάρτισης στη Γραφιστική και την Εκδοτική Παραγωγή' },
+	{
+		degree:
+			'Ανώτερος κύκλος επαγγελματικής κατάρτισης στον Προγραμματισμό με HTML5, CSS3, JavaScript και PHP/MySQL'
+	},
+	{ degree: 'Εντατικό πρόγραμμα React.js — Fernando Herrera, από αρχάριο έως προχωρημένο επίπεδο' }
 ];
 
 const greekProjects = [
@@ -397,14 +395,14 @@ const greekProjects = [
 		title: 'Portfolio δημιουργού ντοκιμαντέρ',
 		dates: 'Νοέμβριος 2026 - Νοέμβριος 2026',
 		description:
-			'Σχεδιασμός και ανάπτυξη ιστοσελίδας portfolio για τη δημιουργό ντοκιμαντέρ Ειρήνη Χατζή. Η ιστοσελίδα παρουσιάζει επιλεγμένες ταινίες, τη δημιουργική της πορεία και την επαγγελματική της εμπειρία μέσα από μια καθαρή, οπτικά εστιασμένη παρουσίαση. Η σκοτεινή, editorial αισθητική υποστηρίζει τη θεματολογία των έργων γύρω από τα ανθρώπινα δικαιώματα, το φύλο και την πολιτική μνήμη, ενώ διευκολύνει την εξερεύνηση κάθε έργου.',
+			'Σχεδιασμός και ανάπτυξη ιστοσελίδας portfolio για τη δημιουργό ντοκιμαντέρ Ειρήνη Χατζή. Η ιστοσελίδα παρουσιάζει επιλεγμένες ταινίες, τη δημιουργική της πρακτική στον κινηματογράφο και το επαγγελματικό της υπόβαθρο μέσα από μια σαφή, οπτικά εστιασμένη εμπειρία. Η σκοτεινή, editorial αισθητική υποστηρίζει τη θεματολογία των έργων γύρω από τα ανθρώπινα δικαιώματα, το φύλο και την πολιτική μνήμη, ενώ διευκολύνει την εξερεύνηση κάθε έργου.',
 		linkType: 'Ιστοσελίδα'
 	},
 	{
 		title: 'Πλατφόρμα μουσικής κοινότητας',
 		dates: 'Οκτώβριος 2026 - σήμερα',
 		description:
-			'Demo πλατφόρμας μουσικής κοινότητας. Το Music Forum συνδέει τοπικούς μουσικούς και ακροατές, ώστε να ανακαλύπτουν καλλιτέχνες, να μοιράζονται μουσική και να συμμετέχουν στην τοπική μουσική σκηνή. Οι καλλιτέχνες παρουσιάζουν τα κομμάτια τους, ενώ τα μέλη ανακαλύπτουν μουσική και μαθαίνουν μέσα από μαθήματα της κοινότητας. Το forum προσφέρει χώρο για αγγελίες μουσικών οργάνων, ανακοινώσεις συναντήσεων και οργάνωση open jam.',
+			'Demo μιας πλατφόρμας μουσικής με επίκεντρο την κοινότητα. Το Music Forum φέρνει κοντά τοπικούς μουσικούς και ακροατές, ώστε να ανακαλύπτουν καλλιτέχνες, να μοιράζονται μουσική και να συμμετέχουν στην τοπική μουσική σκηνή. Οι καλλιτέχνες μπορούν να παρουσιάζουν τα κομμάτια τους στην κοινότητα, ενώ τα μέλη μπορούν να ανακαλύπτουν μουσική και να μαθαίνουν μέσα από μαθήματα που προσφέρει η κοινότητα. Το forum προσφέρει έναν χώρο για αγγελίες μουσικών οργάνων, ανακοινώσεις συναντήσεων και οργάνωση open jam.',
 		linkType: 'Ιστοσελίδα'
 	}
 ];
@@ -414,28 +412,34 @@ export function getResume(locale: Locale) {
 
 	return {
 		...DATA,
+		name: 'Ορέστης Συνεφακούλης',
 		location: 'Αθήνα, Ελλάδα',
-		description: 'Μηχανικός λογισμικού με επιχειρηματικό πνεύμα. Μου αρέσει να δημιουργώ και να βοηθώ ανθρώπους.',
-		summary: `Ονομάζομαι Ορέστης και κατάγομαι από την Ελλάδα. Γεννήθηκα το 1994 και από το καλοκαίρι του 2020 ζω ξανά στην Ελλάδα, έπειτα από οκτώ χρόνια στη Βαρκελώνη της Ισπανίας.
+		description: 'Μηχανικός full-stack.',
+		contact: {
+			...DATA.contact,
+			social: {
+				...DATA.contact.social,
+				email: {
+					...DATA.contact.social.email,
+					name: 'Αποστολή email'
+				}
+			}
+		},
+		summary: `
+Ονομάζομαι Ορέστης και κατάγομαι από την Ελλάδα. Γεννήθηκα το 1994 και, αφού έζησα οκτώ χρόνια στη Βαρκελώνη της Ισπανίας, επέστρεψα στην Ελλάδα το καλοκαίρι του 2020.
 
-Μιλάω ισπανικά, αγγλικά και ελληνικά. Τα ελληνικά είναι η μητρική μου γλώσσα. Παρότι δεν γεννήθηκα σε ισπανόφωνη χώρα, θεωρώ ότι σήμερα μιλάω ισπανικά καλύτερα από αγγλικά, έπειτα από σχεδόν μία δεκαετία στην Ισπανία.
+Μιλάω ισπανικά, αγγλικά και ελληνικά. Τα ελληνικά είναι η μητρική μου γλώσσα. Παρότι δεν μεγάλωσα μιλώντας ισπανικά, θεωρώ ότι μιλάω ισπανικά καλύτερα από αγγλικά, έπειτα από σχεδόν μία δεκαετία στην Ισπανία.
 
-Τον πρώτο χρόνο μου στο εξωτερικό, ενώ μάθαινα ισπανικά, ξεκίνησα ανώτερες σπουδές στον Γραφιστικό Σχεδιασμό και την Εκδοτική Παραγωγή στο Salesians de Sarrià. Εκεί ήρθα για πρώτη φορά σε επαφή με τον προγραμματισμό, μέσα από ένα μάθημα με επίκεντρο το web design και τις βασικές αρχές του κώδικα. Έτσι γνώρισα τα HTML5, CSS3 και, σε κάποιο βαθμό, τη JavaScript.
+Κατά τον πρώτο χρόνο μου στο εξωτερικό, ενώ μάθαινα ισπανικά, γράφτηκα σε πρόγραμμα ανώτερης επαγγελματικής κατάρτισης στη Γραφιστική και την Εκδοτική Παραγωγή στο Salesians de Sarria.
 
-Είμαι δραστήριος, παθιασμένος με τη δουλειά μου, εργατικός, υπομονετικός και αποφασιστικός. Διαχειρίζομαι αποτελεσματικά τον χρόνο μου και εργάζομαι με οργάνωση και προσοχή στη λεπτομέρεια, ώστε να διατηρώ μια μεθοδική και παραγωγική καθημερινότητα. Προσπαθώ να διαχωρίζω την επαγγελματική από την προσωπική μου ζωή, καθώς πιστεύω ότι τα όρια συμβάλλουν στην ισορροπία ανάμεσα στις προσωπικές και επαγγελματικές ανάγκες. Στόχος μου ως προγραμματιστής δεν ήταν ποτέ να είμαι ο καλύτερος, αλλά να συνεργάζομαι και να συνεισφέρω νέες ιδέες και καινοτομία.
+Αυτή ήταν η πρώτη μου ουσιαστική επαφή με τον προγραμματισμό. Παρακολούθησα ένα μάθημα με επίκεντρο τον σχεδιασμό ιστοσελίδων και τις βασικές αρχές προγραμματισμού. Αυτή η εμπειρία με έφερε σε επαφή με τα HTML5, CSS3 και λίγη JavaScript.
 
-Πιστεύω στην ομαδική εργασία, αλλά είμαι επίσης αυτόνομος και ικανός να αναλαμβάνω σημαντικές ευθύνες. Εργάζομαι ως προγραμματιστής περίπου εννέα χρόνια. Αντιμετωπίζω την πορεία μου με διάθεση για νέες προκλήσεις, διεύρυνση των γνώσεών μου, ταχύτερη μάθηση και συνεχή εξέλιξη, τόσο ως επαγγελματίας όσο και, κυρίως, ως άνθρωπος.
+Ως άνθρωπος, είμαι δραστήριος, παθιασμένος, εργατικός, υπομονετικός και αποφασιστικός. Προσπαθώ να διατηρώ χωριστή την επαγγελματική και την προσωπική μου ζωή, καθώς τα σαφή όρια με βοηθούν να ισορροπώ τις προσωπικές και επαγγελματικές μου ανάγκες.
 
-Σε τεχνικό επίπεδο, μου αρέσει να προγραμματίζω και να σχεδιάζω αρχιτεκτονικές για διαδικτυακές και software εφαρμογές. Εστιάζω σε έργα που βελτιώνουν την εμπειρία χρήστη, τις διεπαφές και τις υποδομές, με στόχο να δημιουργώ ένα οικοσύστημα που δεν περιορίζεται απλώς στο να λειτουργεί στην παραγωγή.
+Η φιλοδοξία μου ως προγραμματιστής δεν ήταν ποτέ να είμαι ο καλύτερος, αλλά να συνεργάζομαι αποτελεσματικά και να συνεισφέρω νέες ιδέες και καινοτομία.
 
-Πιστεύω ότι ένα τέτοιο οικοσύστημα πρέπει να είναι συντηρήσιμο, ανθεκτικό και βιώσιμο, ώστε να συμβάλλει στη μακροπρόθεσμη επιτυχία μιας επιχείρησης. Δεν απορρίπτω την τεχνητή νοημοσύνη — το αντίθετο. Τη χρησιμοποιώ καθημερινά, αλλά με προσοχή και κρίση, προσπαθώντας πάντα να κατανοώ γιατί, πού και πώς πρέπει να την εφαρμόζω.
-
-Από την εμπειρία μου στον προγραμματισμό, θυμάμαι μια εποχή που οι άνθρωποι έκαναν ερωτήσεις, συμβουλεύονταν forums, διάβαζαν και τεκμηρίωναν διεξοδικά τις τεχνικές έννοιες. Σήμερα πνιγόμαστε σε έναν ωκεανό πληροφοριών και μερικές φορές θεωρώ σημαντικότερο να εστιάζουμε στην πραγματική γνώση που διαθέτει κάποιος παρά σε όσα παράγει ο Claude ή κάποιο άλλο LLM. Προσπαθώ να εκφράσω με ειλικρίνεια την άποψή μου, γιατί πρέπει να παραμένουμε σε εγρήγορση· διαφορετικά, σε λίγα χρόνια μπορεί να έχουμε χάσει την ουσιαστική γνώση για το πώς λειτουργούν τα οικοσυστήματα ΤΠΕ.
-
-Υποβάλλω το βιογραφικό μου επειδή πιστεύω ότι το προφίλ μου ανταποκρίνεται στις τεχνικές απαιτήσεις θέσεων Front-end ή Full-stack Developer. Προσπάθησα να περιγράψω με σαφήνεια τις φιλοδοξίες μου και την ικανότητά μου να προσαρμόζομαι τόσο σε μικρές όσο και σε μεγάλες ομάδες.
-
-Με εκτίμηση,
-Ορέστης`,
+Προσεγγίζω την επαγγελματική μου πορεία με διάθεση να αναλαμβάνω νέες προκλήσεις, να διευρύνω τις γνώσεις μου, να μαθαίνω γρηγορότερα και να εξελίσσω την οπτική μου τόσο ως επαγγελματίας όσο και, πάνω απ’ όλα, ως άνθρωπος.
+`,
 		navbar: DATA.navbar.map((item, index) => ({
 			...item,
 			label: index === 0 ? 'Αρχική' : 'Έργα'
